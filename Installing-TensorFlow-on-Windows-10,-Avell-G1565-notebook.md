@@ -30,3 +30,14 @@ And finally, I validated the installation
 `>>>> sess = tf.Session()`  
 `>>>> print(sess.run(hello))`  
 
+![](https://github.com/kabrau/blog/blob/master/images/TFTest.PNG)
+
+If the installation is successful the last line is
+
+'Hello, TensorFlow!'
+
+![](https://github.com/kabrau/blog/blob/master/images/TFTest2.PNG)
+
+**You are ready to write codes in TensorFlow !!!**
+
+
