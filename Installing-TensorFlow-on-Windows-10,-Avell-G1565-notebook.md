@@ -20,6 +20,13 @@ Run the command
 `C:\WINDOWS\system32>pip3 install --upgrade tensorflow-gpu`   
 (If you do not have GPUs, run the command: `C:\WINDOWS\system32>pip3 install --upgrade tensorflow` ) 
 
+![](https://github.com/kabrau/blog/blob/master/images/cmdTF.png)
 
+And finally, I validated the installation
 
+`C:> python `  
+`>>>> import tensorflow as tf`  
+`>>>> hello = tf.constant('Hello, TensorFlow!')`  
+`>>>> sess = tf.Session()`  
+`>>>> print(sess.run(hello))`  
 
