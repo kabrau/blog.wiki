@@ -1,11 +1,9 @@
-Avell G1565 notebook  
-Core i7-6700HQ  
-Geforce GTX 1070  
-RAM 32GB  
-Windows 10  
-SSD 440GB 
+I used this in two computers:
 
-I had already installed python 2.7 + theano + keras + CUDA NVIDIA.   
+1) with GPU => Avell G1565 notebook, Core i7-6700HQ, Geforce GTX 1070, RAM 32GB, Windows 10, SSD 440GB 
+1) only CPU => Dell 1564 notebook, Core i5, RAM 8GB, Windows 10, SSD 240GB 
+
+In my Avell, I had already installed python 2.7 + theano + keras + CUDA NVIDIA.   
 So **I deleted everything**, just left the CUDA, because this computer has a GTX 1070 video card and **I want to use the GPU**.   
 
 If you have a GTX and need to install the CUDA drivers, download the installer from the site
@@ -18,7 +16,7 @@ Install Python version 3.5.3, Download the installer from https://www.python.org
 After the installation, I opened the terminal as administrator (_I tried to open the terminal without being an administrator, Python could not install the tensorflow, non-permission error_).  
 Run the command  
 `C:\WINDOWS\system32>pip3 install --upgrade tensorflow-gpu`   
-(If you do not have GPUs, run the command: `C:\WINDOWS\system32>pip3 install --upgrade tensorflow` ) 
+(But in my Dell, I do not have GPUs, I run the command: `C:\WINDOWS\system32>pip3 install --upgrade tensorflow` ) 
 
 ![](https://github.com/kabrau/blog/blob/master/images/cmdTF.png)
 
@@ -38,6 +36,6 @@ If the installation is successful the last line is
 
 ![](https://github.com/kabrau/blog/blob/master/images/TFTest2.PNG)
 
-**You are ready to write codes in TensorFlow !!!**
+**You are ready to write codes in TensorFlow on Windows !!!**
 
 
