@@ -16,15 +16,14 @@ Install Python version 3.5.3, Download the installer from https://www.python.org
 
 Or, if you have Anaconda, create a environment
 
-` />conda create -n TensorFlow python=3.5 `
-
-` />activate TensorFlow `
-
+`C:\WINDOWS\system32>conda create -n TensorFlow python=3.5`   
+`C:\WINDOWS\system32>activate TensorFlow`   
 
 
 After the installation, I opened the terminal as administrator (_I tried to open the terminal without being an administrator, Python could not install the tensorflow, non-permission error_).  
 Run the command  
-`C:\WINDOWS\system32>pip3 install --upgrade tensorflow-gpu`   
+`C:\WINDOWS\system32>pip3 install --upgrade tensorflow-gpu` OR  
+`C:\WINDOWS\system32>pip install --upgrade tensorflow-gpu`   
 (But in my Dell, I do not have GPUs, I run the command: `C:\WINDOWS\system32>pip3 install --upgrade tensorflow` ) 
 
 ![](https://github.com/kabrau/blog/blob/master/images/cmdTF.png)
