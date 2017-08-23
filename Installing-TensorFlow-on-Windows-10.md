@@ -11,7 +11,16 @@ https://developer.nvidia.com/cuda-downloads
 
 From here I followed the guide of the site https://www.tensorflow.org/install/install_windows
 
+
 Install Python version 3.5.3, Download the installer from https://www.python.org/downloads/windows/
+
+Or, if you have Anaconda, create a environment
+
+` />conda create -n TensorFlow python=3.5 `
+
+` />activate TensorFlow `
+
+
 
 After the installation, I opened the terminal as administrator (_I tried to open the terminal without being an administrator, Python could not install the tensorflow, non-permission error_).  
 Run the command  
