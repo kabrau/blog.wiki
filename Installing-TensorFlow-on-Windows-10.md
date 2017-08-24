@@ -22,7 +22,8 @@ Or, if you have Anaconda, create a environment
 
 `C:\WINDOWS\system32>conda create -n TensorFlow python=3.5`   
 `C:\WINDOWS\system32>activate TensorFlow`   
-`C:\WINDOWS\system32>pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/windows/gpu/tensorflow_gpu-1.3.0-cp35-cp35m-win_amd64.whl`   
+`CUDA 6 C:\WINDOWS\system32>pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/windows/gpu/tensorflow_gpu-1.3.0-cp35-cp35m-win_amd64.whl`   
+`CUDA 5 C:\WINDOWS\system32>pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/windows/gpu/tensorflow_gpu-1.2.1-cp35-cp35m-win_amd64.whl`   
 
 
 ![](https://github.com/kabrau/blog/blob/master/images/cmdTF.png)
