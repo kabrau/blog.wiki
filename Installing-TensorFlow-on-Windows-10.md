@@ -46,4 +46,5 @@ If the installation is successful the last line is
 
 **You are ready to write codes in TensorFlow on Windows !!!**
 
-
+Se não funcionar, pode rodar [tensorflow_self_check.py](https://github.com/kabrau/blog/blob/master/scripts/tensorflow_self_check.py) para fazer uma verificação
+Retirado de: https://gist.github.com/mrry/ee5dbcfdd045fa48a27d56664411d41c
